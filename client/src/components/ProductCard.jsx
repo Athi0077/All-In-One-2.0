@@ -100,7 +100,7 @@ const ProductCard = ({ product }) => {
 
       {/* Content */}
       <div className="p-3.5 sm:p-4 flex flex-col flex-grow border-t border-border/40">
-        {product.brand && (
+        {product.brand && product.brand.toLowerCase() !== 'yalli' && (
           <div className="text-[11px] font-semibold text-text-muted uppercase tracking-wide mb-0.5 truncate">
             {product.brand}
           </div>
