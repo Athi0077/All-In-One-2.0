@@ -1,0 +1,16 @@
+{
+  "name": "AllinOne Store",
+  "short_name": "AllinOne",
+  "description": "One Store. Everything You Need.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
